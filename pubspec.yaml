@@ -1,0 +1,44 @@
+name: photo_organizer
+description: 智能相册分类助手 - 自动整理手机照片
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 相册访问核心库
+  photo_manager: ^3.0.0
+  # EXIF信息读取
+  exif: ^3.0.0
+  # 本地数据存储
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  # 状态管理
+  provider: ^6.0.5
+  # 网络请求（用于云端API）
+  http: ^1.1.0
+  # 权限管理
+  permission_handler: ^11.0.0
+  # 日期格式化
+  intl: ^0.19.0
+  # 文件路径处理
+  path_provider: ^2.1.0
+  # 图片显示
+  cached_network_image: ^3.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  # Hive类型适配器生成
+  hive_generator: ^2.0.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
